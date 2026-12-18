@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <main class="pricing-section">
+        <header>
+            <h1>Choose Your Plan</h1>
+            <p>Simple pricing for everyone. Upgrade as you grow.</p>
+        </header>
+
+        <div class="billing-toggle" aria-label="Billing period">
+            <button class="toggle-btn active" data-period="monthly"
+                aria-pressed="true">Monthly</button>
+            <button class="toggle-btn" data-period="yearly"
+                aria-pressed="false">Yearly</button>
+            <span class="save-label">Save 20%</span>
+        </div>
+
+        <section class="pricing-grid">
+
+            <article class="pricing-card" data-plan="starter">
+                <h2>Starter</h2>
+                <p class="description">Perfect for individuals getting started.</p>
+                <div class="price">
+                    <span class="amount" data-monthly="9" data-yearly="86">$9</span>
+                    <span class="period">/ month</span>
+                </div>
+                <ul>
+                    <li>5 Projects</li>
+                    <li>Basic Analytics</li>
+                    <li>5 GB Storage</li>
+                    <li>Email Support</li>
+                    <li>Basic Templates</li>
+                </ul>
+                <button class="plan-btn">Get Started</button>
+            </article>
+
+            <article class="pricing-card popular" data-plan="pro">
+                <span class="ribbon">POPULAR</span>
+                <h2>Pro</h2>
+                <p class="description">Best for growing professionals.</p>
+                <div class="price">
+                    <span class="amount" data-monthly="19" data-yearly="182">$19</span>
+                    <span class="period">/ month</span>
+                </div>
+                <ul>
+                    <li>Unlimited Projects</li>
+                    <li>Advanced Analytics</li>
+                    <li>50 GB Storage</li>
+                    <li>Priority Support</li>
+                    <li>Premium Templates</li>
+                </ul>
+                <button class="plan-btn">Choose Pro</button>
+            </article>
+
+            <article class="pricing-card" data-plan="team">
+                <span class="ribbon best-value">BEST VALUE</span>
+                <h2>Team</h2>
+                <p class="description">Great for teams and businesses.</p>
+                <div class="price">
+                    <span class="amount" data-monthly="39" data-yearly="374">$39</span>
+                    <span class="period">/ month</span>
+                </div>
+                <ul>
+                    <li>Unlimited Projects</li>
+                    <li>Team Analytics</li>
+                    <li>200 GB Storage</li>
+                    <li>24/7 Support</li>
+                    <li>Team Collaboration</li>
+                </ul>
+                <button class="plan-btn">Choose Team</button>
+            </article>
+
+        </section>
+    </main>
+
+</body>
+</html>
